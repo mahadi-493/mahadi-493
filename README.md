@@ -15,6 +15,5 @@ My goal is to build impactful projects and publish high-quality AI research.
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=mahadi-493&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadi-493&layout=compact&theme=tokyonight&hide_border=true" />
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahadi-493&theme=tokyonight&hide_border=true" />
 
 
